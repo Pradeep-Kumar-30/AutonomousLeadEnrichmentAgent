@@ -22,6 +22,8 @@ class Provider(IsolatedAsyncioTestCase):
                 "emails": ["invented@example.com"],
                 "confidence": 0.91,
                 "leadership": [],
+                "overview_sources": [1],
+                "audience_sources": [1],
             }
             return httpx.Response(
                 200,

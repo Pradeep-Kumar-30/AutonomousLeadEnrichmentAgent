@@ -57,5 +57,13 @@
       "privacy@supabase.com",
       "security@supabase.com"
     ]
+  },
+  "citations": {
+    "overview_sources": [
+      1
+    ],
+    "audience_sources": [
+      1
+    ]
   }
 }

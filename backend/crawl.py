@@ -90,7 +90,7 @@ async def guard(route):
     await route.abort()
 
 
-async def crawl(domain: str) -> tuple[list, list]:
+async def crawl(domain: str, report=None, max_pages: int = 6) -> tuple[list, list]:
     pages, warnings = [], []
     pending = {f"https://{domain}/": -1}
     seen = set()
@@ -98,8 +98,10 @@ async def crawl(domain: str) -> tuple[list, list]:
         browser = await pw.chromium.launch(channel=os.getenv("BROWSER_CHANNEL") or None)
         ctx = await browser.new_context(service_workers="block")
         await ctx.route("**/*", guard)
-        while pending and len(seen) < 6:
+        while pending and len(seen) < max_pages:
             url = min(pending, key=pending.get)
+            if report:
+                report("Discovery" if not seen else "Crawling", url)
             del pending[url]
             seen.add(url)
             page = await ctx.new_page()
@@ -128,6 +130,8 @@ async def crawl(domain: str) -> tuple[list, list]:
                     raise ValueError("empty or blocked page")
                 links = data.pop("links")
                 pages.append(dict(url=page.url, **data))
+                if report:
+                    report("Collected", page.url)
                 for href, _ in links:
                     target = href.split("#")[0].split("?")[0].rstrip("/")
                     score = rank(target, domain)

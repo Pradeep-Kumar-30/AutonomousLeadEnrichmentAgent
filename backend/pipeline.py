@@ -13,7 +13,11 @@ DEFAULT = ["postman.com", "supabase.com", "vapi.ai"]
 
 
 async def enrich(
-    domain: str, capture: Path | None = None, replay: Path | None = None
+    domain: str,
+    capture: Path | None = None,
+    replay: Path | None = None,
+    report=None,
+    max_pages: int = 6,
 ) -> dict:
     row = {
         "domain": domain,
@@ -31,11 +35,24 @@ async def enrich(
             context = snapshot["context"]
             row["warnings"] = snapshot["warnings"]
         else:
-            pages, row["warnings"] = await asyncio.wait_for(crawl(name), 150)
+            pages, row["warnings"] = await asyncio.wait_for(
+                crawl(name, report, max_pages)
+                if report or max_pages != 6
+                else crawl(name),
+                150,
+            )
+            if report:
+                report("Cleaning", f"{len(pages)} pages")
             context = evidence(pages)
         row["sources"] = [p["url"] for p in context]
         if not context:
             raise ValueError("No usable public pages")
+        row["contacts"] = {
+            email: [
+                p["url"] for p in context if email in [e.lower() for e in p["emails"]]
+            ]
+            for email in sorted({e.lower() for p in context for e in p["emails"]})
+        }
         if capture:
             capture.mkdir(exist_ok=True, parents=True)
             (capture / f"{name}.json").write_text(
@@ -47,15 +64,45 @@ async def enrich(
                 encoding="utf8",
             )
         if replay:
+            if report:
+                report("Replay", "Loading saved model response")
             lead = grounded(Lead.model_validate(snapshot["response"]), context)
             row["usage"] = {"model": snapshot["model"], "replayed": True}
         elif os.getenv("OPENAI_API_KEY"):
+            if report:
+                report("Extraction", "Requesting structured company data")
             lead, row["usage"] = await asyncio.wait_for(extract(context), 155)
         else:
             row["status"] = "collected"
             row["warnings"].append("Set OPENAI_API_KEY for live extraction.")
             return row
-        row.update(status="complete", data=lead.model_dump())
+        if report:
+            report("Validation", "Checking sources and contact details")
+        citations = snapshot.get("citations", {}) if replay else lead.model_dump()
+        row["evidence"] = {
+            key: [
+                p["url"]
+                for i, p in enumerate(context, 1)
+                if i in citations.get(field, [])
+            ]
+            for key, field in [
+                ("overview", "overview_sources"),
+                ("target_audience", "audience_sources"),
+            ]
+        }
+        for person in lead.leadership:
+            row["evidence"][person.name] = [
+                p["url"]
+                for p in context
+                if person.name.casefold()
+                in (
+                    p["text"] + " " + " ".join(label for _, label in p["profiles"])
+                ).casefold()
+            ]
+        row.update(
+            status="complete",
+            data=lead.model_dump(exclude={"overview_sources", "audience_sources"}),
+        )
     except Exception as exc:  # noqa: BLE001 - isolate failures per company
         row["warnings"].append(
             str(exc)[:180] if type(exc) is ValueError else type(exc).__name__

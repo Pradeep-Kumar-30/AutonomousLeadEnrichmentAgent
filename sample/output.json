@@ -40,6 +40,38 @@
     "usage": {
       "model": "ChatGPT (interactive extraction)",
       "replayed": true
+    },
+    "contacts": {
+      "accommodations@postman.com": [
+        "https://www.postman.com/company/careers/"
+      ],
+      "info-jp@postman.com": [
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-us/"
+      ],
+      "info@postman.com": [
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-us/"
+      ]
+    },
+    "evidence": {
+      "overview": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/pricing/"
+      ],
+      "target_audience": [
+        "https://www.postman.com/pricing/"
+      ],
+      "Abhinav Asthana": [
+        "https://www.postman.com/company/about-postman/"
+      ],
+      "Ankit Sobti": [
+        "https://www.postman.com/company/about-postman/"
+      ],
+      "Abhijit Kane": [
+        "https://www.postman.com/company/about-postman/"
+      ]
     }
   },
   {
@@ -70,6 +102,31 @@
     "usage": {
       "model": "ChatGPT (interactive extraction)",
       "replayed": true
+    },
+    "contacts": {
+      "abuse@supabase.com": [
+        "https://supabase.com/contact-us"
+      ],
+      "help-events@supabase.com": [
+        "https://supabase.com/contact-us"
+      ],
+      "legal@supabase.com": [
+        "https://supabase.com/contact-us"
+      ],
+      "privacy@supabase.com": [
+        "https://supabase.com/contact-us"
+      ],
+      "security@supabase.com": [
+        "https://supabase.com/contact-us"
+      ]
+    },
+    "evidence": {
+      "overview": [
+        "https://supabase.com/"
+      ],
+      "target_audience": [
+        "https://supabase.com/"
+      ]
     }
   },
   {
@@ -94,6 +151,19 @@
     "usage": {
       "model": "ChatGPT (interactive extraction)",
       "replayed": true
+    },
+    "contacts": {
+      "support@vapi.ai": [
+        "https://vapi.ai/privacy"
+      ]
+    },
+    "evidence": {
+      "overview": [
+        "https://vapi.ai/"
+      ],
+      "target_audience": [
+        "https://vapi.ai/"
+      ]
     }
   }
 ]

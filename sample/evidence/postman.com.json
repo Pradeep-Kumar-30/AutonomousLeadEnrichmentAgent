@@ -67,5 +67,15 @@
       "info-jp@postman.com",
       "info@postman.com"
     ]
+  },
+  "citations": {
+    "overview_sources": [
+      1,
+      2,
+      4
+    ],
+    "audience_sources": [
+      4
+    ]
   }
 }
