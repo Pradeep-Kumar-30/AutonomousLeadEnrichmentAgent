@@ -1,0 +1,61 @@
+{
+  "context": [
+    {
+      "url": "https://supabase.com/",
+      "profiles": [],
+      "emails": [],
+      "text": "Build in a weekend\nScale to millions\nStart your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.\nStart your project\nRequest a demo\nBuild multiplayer experiences\nwith real-time data synchronization.\nVector\nIntegrate your favorite ML-models to store, index and search vector embeddings.\nOpenAI\nHugging Face\nUse Supabase with\nReact\nimport { createClient } from '@supabase/supabase-js'\nconst supabase = createClient(\nprocess.env.SUPABASE_URL,\nEmpowering 2,000+ employees to build production software with AI.\nThe thing that makes everything possible, all of our rapid development now and AI-generated or assisted development, is Supabase. That's the giant whose shoulders we can stand on.\nSeth Siegler, Chief Innovation Officer, eXp Realty\nPhoenix Energy\nMigrated critical infrastructure from MongoDB with zero downtime.\nWe needed a system that could handle serious performance and security requirements — without slowing down our developers. Supabase has given us both.\nKris Woods, CTO, Phoenix Energy\nChatbase\nScaled from z"
+    },
+    {
+      "url": "https://supabase.com/company",
+      "profiles": [],
+      "emails": [],
+      "text": "Base Case Capital\nAlex Solomon\nPagerDuty Cofounder\nAnkit Jain\nInfinitus Founder\nAron Korenblit\nEducation at Airtable\nQuiet Capital\nBen Tossell\nMakerpad Founder\nBrian Douglas\nGitHub DevRel\nRogue Capital\nChris Nguyen\nLogDNA Founder\nChristian Bach\nNetlify Cofounder\nElad Gill\nInvestor\nGuillermo Rauch\nVercel Founder\nHarold Giménez\nHashiCorp - VP Eng\nJason Warner\nGitHub CTO\nJeff Morris Jr.\nChapter One\nVercel CRO\nKurt Mackey\nFly Founder\nLee Robinson\nVercel DevRel\nMathias Biilmann Christensen\nMike Krieger\nInstagram Cofounder\nPedro Canahuati\n1Password CTO, Ex-Facebook\nPiruze Sabuncu\nStripe\nTemporal DevRel\nSolomon Hykes\nDocker Cofounder\nThorsten Schaeff\nStripe DevRel\nTod Sacerdoti\nPipedream Founder\nTodd and Rahul Angel Fund\nTom Preston-Werner\nGitHub Cofounder\nTyler McGinnis\nUI.dev Cofounder\nYuri Sagalov\nWayfinder Ventures\nOpen Source Firebase Alternative with Paul Copplestone of Supabase\nTeam\nSupabase is fully remote, with a strong affinity for open source maintainers and ex-Founders. Our engineering team is made up of developers from AWS, Google, Palantir, Stripe, and other YC companies.\nJoin"
+    },
+    {
+      "url": "https://supabase.com/contact-us",
+      "profiles": [],
+      "emails": [
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "abuse@supabase.com",
+        "security@supabase.com",
+        "help-events@supabase.com"
+      ],
+      "text": "Use the right channel below so we can get you to the right team quickly.\nLegal\nlegal@supabase.com\nFor general legal inquiries.\nPrivacy\nprivacy@supabase.com\nFor questions about personal data, data subject rights requests, GDPR/CCPA inquiries, or how Supabase processes personal information.\nAbuse & Acceptable Use\nabuse@supabase.com\nTo report suspected violations of our Acceptable Use Policy, including spam, phishing, malware, or unlawful activity involving Supabase services.\nSecurity\nsecurity@supabase.com\nTo responsibly disclose potential security vulnerabilities or report suspected security incidents involving Supabase infrastructure or services.\nEvents\nhelp-events@supabase.com\nFor hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit.\nGrievance Officer\nContact Us\nNeed help? Want to report something? Have a legal question?\nAttn: Tracy Lane\nIn jurisdictions that require the designation of a Grievance Officer or similar compliance contact, Tracy Lane, General Counsel of Supabase, Inc., serves in tha"
+    },
+    {
+      "url": "https://supabase.com/pricing",
+      "profiles": [],
+      "emails": [],
+      "text": "24 hours\n28 days\nBasic Multi-Factor Auth\nAbout Basic Multi-Factor Auth\nAdvanced Multi-Factor Auth - Phone\nAbout Advanced Multi-Factor Auth - Phone\n$75 per month for first project\nthen $10 per month per additional projects\nPredictable pricing, designed to scale\nStart building for free, collaborate with your team, then scale to millions of users\nAI TOOLS\nAsk ChatGPT\nAsk Claude\nCopy as Markdown\nFree\nPerfect for passion projects & simple websites.\n/ month\nStart for Free\nFree projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage\nCommunity support\nPro\nMost Popular\nFor production applications with the power to scale.\nFrom\n$25\nGet Started\nFirst project included.\nAdditional from $10/mo.\nSee how pricing scales\nEverything in the Free Plan, plus:\n100,000 monthly active users\nthen $0.00325 per MAU\n8 GB disk size per project\nthen $0.125 per GB\n250 GB egress\nthen $0.09 per GB\n250 GB cached egress\nthen $0.03 per GB\n10"
+    },
+    {
+      "url": "https://supabase.com/support",
+      "profiles": [],
+      "emails": [],
+      "text": "SUPPORT\nHello, how can we help?\nHow do I rest\nOur Discord community can help with code-related issues. Many questions are answered in minutes.\nIssues\nFound a bug? We’d love to hear about it in our GitHub issues.\nReport an issue\nFeature requests\nWant to suggest a new feature? Share it with us on GitHub discussions.\nSuggest a feature\nCan’t find what you’re looking for?\nThe Supabase Support Team is ready to help.\nResponse time for support tickets will vary depending on plan type and severity of the issue.\nContact enterprise sales\nOpen support ticket"
+    },
+    {
+      "url": "https://supabase.com/careers",
+      "profiles": [],
+      "emails": [],
+      "text": "REMOTE, BAY AREA, CA, US\nAWS Partner Marketing Manager\nDirector of Technology Partnerships\nRevOps\nGTM, Strategic Planning\nSupabase\nCareers\nWe're on a mission to build the best developer platform\nExplore remote opportunities and join our team to help us achieve it.\nOpen positions (78)\n350+\nteam members\nin 60+ countries\n20+\nlanguages spoken\n$1B\nraised\n540,000+\ncommunity members\n40,000+\nmemes posted\n(and counting)\nWe work together, wherever we are\nWorking in a globally distributed team is rewarding but has its challenges. We are across many different timezones, so we use tools like Notion, Slack, and Discord to stay connected to our team, and our community.\nWe deeply believe in the efficacy of collaborative open source\nWhat is Supabase\nSupabase is the Postgres development platform, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge\nSupabase was born-remote. Having a globally distributed, open source company is our secret weapon to hiring top-tier talent.\nHuman powered\nAs a completely remote and asynchronous team, we focus on these five trai"
+    }
+  ],
+  "warnings": [],
+  "model": "ChatGPT (interactive extraction)",
+  "response": {
+    "overview": "Supabase provides a Postgres database with authentication, storage and data APIs. Developers can also run edge functions, synchronize real-time data and search vector embeddings.",
+    "target_audience": "Developers and product teams building database-backed applications.",
+    "leadership": [],
+    "confidence": 0.74,
+    "emails": [
+      "abuse@supabase.com",
+      "help-events@supabase.com",
+      "legal@supabase.com",
+      "privacy@supabase.com",
+      "security@supabase.com"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "context": [
+    {
+      "url": "https://www.postman.com/",
+      "profiles": [],
+      "emails": [],
+      "text": "claude plugin marketplace add anthropics/claude-plugins-official\nSTEP 2\nclaude plugin install postman@claude-plugins-official\napi-discovery\nFind and reuse the APIs already in your org\nAPI\nengineering_\nengineering\nfor your agents\nMove from development to production faster, with higher accuracy\nand fewer tokens. Context, simulation, and verification for every agent.\nOnboard Your Agent\nWorks with Claude Code, Cursor, Codex and other coding agents\nDownload for Windows\nNot your OS? Download for Windows ARM64, Mac (Intel Chip, Apple Silicon Chip), or Linux (x64, ARM64)\nEquip your agents with pre-built skills\nDrop the Postman CLI into your coding agent: postman init loads Postman's agent skills so it can run collections, tests, and API workflows without leaving your editor. Run postman skills status to keep skills current.\nMARKETPLACE\nRead the docs\nGET THE POSTMAN PLUGIN\nClaude Code\nSTEP 1\napi-testing\nGenerate request collections and assertions that catch regressions\napi-mocking\nSpin up a mock server before the API exists\napi-monitoring\nWatch live endpoints for uptime and drift\nci-integrati"
+    },
+    {
+      "url": "https://www.postman.com/company/about-postman/",
+      "profiles": [],
+      "emails": [
+        "info@postman.com",
+        "info-jp@postman.com"
+      ],
+      "text": "About Postman\nPostman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.\nThe founders\nPostman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platform, and the three founders still lead the company to this day.\n(Photo caption from left to right, Ankit Sobti, Abhinav Asthana, and Abhijit Kane).\nOur values\nSan Francisco, CA 94105\n+1 415 796 6470\ninfo@postman.com\nGet directions →\nBangalore\n〒100-6510東京都代田区丸の内1-5-1新丸の内ビルディング10F\n+81-3-6843-3777\ninfo-jp@postman.com\nWe're hiring\nIf you've read this far, we like you already. We're always searching for smart, nice people in all fields, so feel free to take a peek at our open positions.\nAt Postman, we create with th"
+    },
+    {
+      "url": "https://www.postman.com/company/contact-us/",
+      "profiles": [],
+      "emails": [
+        "info@postman.com",
+        "info-jp@postman.com"
+      ],
+      "text": "Contact us\nGeneral and media questions\nEmail info@postman.com\nView media assets →\nContact sales\n〒100-6510東京都千代田区丸の内1-5-1新丸の内ビルディング10F\nJoin our team\nJoin the Postman team and help us build the future of API-first software. Check out our open positions below.\n← About Postman\nContact sales →\nCustomer support\nVisit our Support Center to submit a ticket, ask the Postman community a question, or for account-specific issues.\nVisit Our Support Center\nView Open Positions"
+    },
+    {
+      "url": "https://www.postman.com/pricing/",
+      "profiles": [],
+      "emails": [],
+      "text": "Pricing built for how you work\nClear plans for individuals, teams, and enterprises\nFor humans\nPer-seat plans for your team\nFor agents\nNew\nPay only for what your agent uses\nPay monthly\nPay annually (Save up to 25%)\nFree\nFor individuals building and testing APIs\nper month\nGet Started\n100 AI credits\nAPI client & core tools\nSpecs & mock servers\nNative Git\nCollection Runner & Performance Testing runs\nManual Flows\nSolo\nFor individuals who want to move faster with AI and automation\nper month (billed annually)\nEverything in Free, and:\n400 AI credits / month\nData-driven testing with exports\nUnlimited private NPM packages & library\nCustom-branded documentation\nUnlimited custom domains\nExpanded API monitoring\nTeam\nFor teams building and shipping APIs together\n$19\nper user/month (billed annually)\nBuy with AWS\nEverything in Solo, and:\n400 AI credits / user / month\nTeam collaboration\nUnlimited workspace & collection viewers\nBasic role-based access control (RBAC)\nSimple Security (add-on)\nEnterprise\nFor organizations building, managing, and distributing APIs at scale\nContact sales for pricing\nContac"
+    },
+    {
+      "url": "https://www.postman.com/company/careers/",
+      "profiles": [],
+      "emails": [
+        "accommodations@postman.com"
+      ],
+      "text": "Become a Postmanaut!\nJoin a global community on a mission to help build an API-first world.\nJoin us\nWe are a hybrid workplace and diversity-focused company. We hire and retain the best talent from around the globe by reaching a wide breadth of communities and tapping nontraditional paths to find our ideal teammates.\nAt Postman, we offer a carefully curated blend of world-class benefits so that you can maintain a healthy work-life balance and peace of mind. Your loved ones will thank you for joining us!\nView open positions →\nEqual opportunity\nAt Postman, diversity means we implement informed policies and practices to grow a company that reflects global experiences and identities while treating each person with fairness and dignity.\nInclusion is the choice we make each day and with every interaction, to foster a workplace and world where people of all backgrounds not only belong but excel. We understand that together, we succeed better.\nPostman is unapologetically committed to Equal Opportunity Employment. We proudly offer equal employment opportunities to everyone regardless of race, "
+    }
+  ],
+  "warnings": [],
+  "model": "ChatGPT (interactive extraction)",
+  "response": {
+    "overview": "Postman provides a platform for building, testing and using APIs. Teams can collaborate on specifications, simulate services and run performance tests.",
+    "target_audience": "Individual developers, API teams and enterprises managing shared APIs.",
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO and co-founder",
+        "linkedin": null
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "Co-founder",
+        "linkedin": null
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Co-founder",
+        "linkedin": null
+      }
+    ],
+    "confidence": 0.9,
+    "emails": [
+      "accommodations@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ]
+  }
+}

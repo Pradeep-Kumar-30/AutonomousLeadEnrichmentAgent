@@ -1,0 +1,99 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "complete",
+    "sources": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/careers/"
+    ],
+    "warnings": [],
+    "data": {
+      "overview": "Postman provides a platform for building, testing and using APIs. Teams can collaborate on specifications, simulate services and run performance tests.",
+      "target_audience": "Individual developers, API teams and enterprises managing shared APIs.",
+      "emails": [
+        "accommodations@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "confidence": 0.9
+    },
+    "usage": {
+      "model": "ChatGPT (interactive extraction)",
+      "replayed": true
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "complete",
+    "sources": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/pricing",
+      "https://supabase.com/support",
+      "https://supabase.com/careers"
+    ],
+    "warnings": [],
+    "data": {
+      "overview": "Supabase provides a Postgres database with authentication, storage and data APIs. Developers can also run edge functions, synchronize real-time data and search vector embeddings.",
+      "target_audience": "Developers and product teams building database-backed applications.",
+      "emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "leadership": [],
+      "confidence": 0.74
+    },
+    "usage": {
+      "model": "ChatGPT (interactive extraction)",
+      "replayed": true
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "complete",
+    "sources": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/careers",
+      "https://vapi.ai/privacy"
+    ],
+    "warnings": [],
+    "data": {
+      "overview": "Vapi helps teams build, deploy and improve AI voice agents. Its platform supports workflows such as customer support, lead qualification and appointment scheduling.",
+      "target_audience": "Developers and businesses automating phone conversations.",
+      "emails": [
+        "support@vapi.ai"
+      ],
+      "leadership": [],
+      "confidence": 0.72
+    },
+    "usage": {
+      "model": "ChatGPT (interactive extraction)",
+      "replayed": true
+    }
+  }
+]

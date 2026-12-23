@@ -1,0 +1,14 @@
+.tools/
+*.log
+.venv/
+.env
+__pycache__/
+node_modules/
+dist/
+.cache/
+runs/
+*.mp4
+*.webm
+*.zip
+.pytest_cache/
+.ruff_cache/

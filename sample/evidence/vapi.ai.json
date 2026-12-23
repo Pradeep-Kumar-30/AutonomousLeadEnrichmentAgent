@@ -1,0 +1,41 @@
+{
+  "context": [
+    {
+      "url": "https://vapi.ai/",
+      "profiles": [],
+      "emails": [],
+      "text": "\"We reached profitability in Mexico due to this transformation. We're serving twice the customers we were before... and we did this while focusing on the most important part that was the level of service and the experience that our customers were having.\"\nAlejandro Maza,\nChief Product & AI Officer, Kavak\nRead case study\nWatch the case study\nRecursive self-improvement is here. Get early access to Agent Loop•Join the waitlist\nVoice agents\nfor builders\nYour agents, your rules. Build, deploy, and improve voice agents as fast as you ship.\nGet started\nBuild with MCP\nCustomer Support\nLead Qualification\nAppointment Scheduling\nStart call\nMic permissions needed\nBack\nResolve support issues with a Vapi agent\nLearn how\n0:00\nSUPPORT AGENT\n\"When Ring customers call in, they expect fast, high-quality support. We went from zero to production in two weeks, and 100% of our inbound volume now runs through Vapi. Most importantly, we've maintained our high bar of support for our customers and CSAT scores have improved.\"\nJason Mitura\nVP of Software Development\nTRUSTED AT ENTERPRISE SCALE\nUNIFIED PLATFORM\nO"
+    },
+    {
+      "url": "https://vapi.ai/pricing",
+      "profiles": [],
+      "emails": [],
+      "text": "PRICING\nPricing aligned to your needs\nCALCULATOR\nHow many minutes do you plan to use per month?\n10k\n50k\n100k\n500k\n1,000\nmin/mo\nTRANSCRIBER\nDeepgram\n$0.0095 - $0.0099/min\nINTELLIGENCE MODEL\nOpenAI\n$0.0077 - $0.0452/min\nVOICE\nElevenLabs\n$0.0146 - $0.0238/min\nNo Success Package\nGet started for free, and then pay only for the minutes that run\nBy Usage\nIncluded\n$5 free credits to get you started\n2 organizations\n1 included Vapi phone number\n4 concurrent calls\n14 days raw data retention\nFull model catalog\nFull platform access\nPeer to peer support via Discord community\nEmail support without SLA\nChoose your Success Package\nCore\nFor builders & early teams\n$29\n/ month\n5 included Vapi phone numbers\n10 concurrent calls\n30 days raw data retention\nZDR included\nEmail support\n2 business day response SLA\nPro\nFor scaling teams in production\n$999\n10% of Vapi hosting fee\n$999/mo minimum\n10 organizations\n10 included Vapi phone numbers\n30 concurrent calls\n180 days raw data retention\nRBAC + ZDR\nEmail + dedicated Slack support\n1 business day response SLA\n99% uptime SLA\nPremier\nFor sophisticated orgs scaling "
+    },
+    {
+      "url": "https://vapi.ai/careers",
+      "profiles": [],
+      "emails": [],
+      "text": "CAREERS\nBuild the future of voice\nVapi is where bleeding-edge tech, brilliant minds, and relentless execution come together to shape voice as humanity's next interface.\nOur mission: Help every business build their human interface.\nOpen positions\nOPERATING PRINCIPLES\nHow we work, how we make decisions, and how we treat each other.\nBuild something worthy of love.\nCraft is how we love our customers, and how we make a life of work worth living. Things that merely work are the floor. We are here to make things people love.\nCommit and follow through.\nWe finish what we start. The hardest thing at a company is being someone people can count on. We choose to be that.\nWhy not today?\nThe things that delight customers usually don’t take long. Find the path that unlocks value today.\nSeek raw input.\nDashboards, summaries, and second-hand accounts are surface level. Go to the source– customers and each other– and dig until something amazing shows up. That’s where real value is created.\nIt’s our problem.\nWhen something goes wrong, no one stands alone. The team owns it– we share credit freely, have e"
+    },
+    {
+      "url": "https://vapi.ai/privacy",
+      "profiles": [],
+      "emails": [
+        "support@vapi.ai"
+      ],
+      "text": "Other Data\nWhile using our Service, we may also collect the following information: sex, age, date of birth, place of birth, passport details, citizenship, registration at place of residence and actual address, telephone number (work, mobile), details of documents on education, qualification, professional training, employment agreements, non-disclosure agreements, information on bonuses and compensation, information on marital status, family members, social security (or other taxpayer identification) number, office location, and other data.\nWe may also store customer contact numbers used for two-factor authentication, billing communications, or support, in accordance with applicable regulations like the GDPR.\nUse of Data\nVapi Inc. uses the collected data for various purposes:\nIf you are a resident of the European Union (EU) and European Economic Area (EEA), you have certain data protection rights, covered by GDPR. – See more at https://eur-lex.europa.eu/eli/reg/2016/679/oj\nWe aim to take reasonable steps to allow you to correct, amend, delete, or limit the use of your Personal Data.\nI"
+    }
+  ],
+  "warnings": [],
+  "model": "ChatGPT (interactive extraction)",
+  "response": {
+    "overview": "Vapi helps teams build, deploy and improve AI voice agents. Its platform supports workflows such as customer support, lead qualification and appointment scheduling.",
+    "target_audience": "Developers and businesses automating phone conversations.",
+    "leadership": [],
+    "confidence": 0.72,
+    "emails": [
+      "support@vapi.ai"
+    ]
+  }
+}
