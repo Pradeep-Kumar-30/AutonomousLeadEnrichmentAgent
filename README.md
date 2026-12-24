@@ -1,5 +1,6 @@
 # Signal Desk
 
+
 A local lead enrichment agent for public company websites. Run a list of domains in Python or use the React, JavaScript and Tailwind dashboard. Both paths use the same Playwright crawler and Pydantic models.
 
 ## Quick start
