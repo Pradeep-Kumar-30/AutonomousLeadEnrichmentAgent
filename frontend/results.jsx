@@ -85,11 +85,11 @@ export function Stats({ rows }) {
     ],
   ];
   return (
-    <div className="grid grid-cols-2 xl:grid-cols-4 gap-4 my-5">
-      {metrics.map(([Icon, label, value], i) => (
-        <div className="panel metric" key={label}>
-          <span className={["blue", "mint", "purple", "amber"][i]}>
-            <Icon size={21} />
+    <div className="panel metrics grid grid-cols-2 md:grid-cols-4">
+      {metrics.map(([Icon, label, value]) => (
+        <div className="metric" key={label}>
+          <span>
+            <Icon size={17} />
           </span>
           <div>
             <div className="sub">{label}</div>
@@ -308,7 +308,7 @@ export function Profile({ r, back, format }) {
         </p>
       )}
       {r.warnings.map((x, i) => (
-        <p className="text-amber-800" key={i}>
+        <p className="notice" key={i}>
           {x}
         </p>
       ))}

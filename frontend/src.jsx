@@ -18,7 +18,7 @@ import {
   Play,
   RefreshCw,
 } from "lucide-react";
-import { Emblem, Network } from "./visuals";
+import { Emblem } from "./visuals";
 import { Stats, Table, Profile } from "./results";
 import "./style.css";
 
@@ -55,25 +55,19 @@ async function api(path, body) {
 function Hero({ overview = false }) {
   return (
     <section className="hero">
-      <Network />
-      <div className="relative">
-        <div className="eyebrow">
-          <Sparkles size={15} />
-          LEAD ENRICHMENT AGENT
-        </div>
+      <div>
         <h1>
           {overview ? "From domains to sales intelligence" : "Lead enrichment"}
         </h1>
-        <p>
-          Turn company websites into profiles with contacts, leadership and
-          source links.
-        </p>
+        <p>Find company contacts, leadership and supporting sources.</p>
+      </div>
+      <div className="flex items-center gap-2">
         <a className="btn primary" href="#enrich">
           <Plus />
           New enrichment
         </a>
         {overview && (
-          <a className="btn ml-2" href="#dashboard">
+          <a className="btn" href="#dashboard">
             Dashboard
             <ArrowRight />
           </a>
@@ -86,7 +80,7 @@ function Feed({ job }) {
   return (
     <section className="panel p-5">
       <div className="flex items-center gap-2 flex-wrap">
-        <Activity size={19} color="#1462ee" />
+        <Activity size={19} />
         <h2>Agent activity</h2>
         <span className="ml-auto sub">
           {job.state} · {job.rows.length}/{job.domains.length} processed
@@ -302,7 +296,7 @@ function App() {
           <span className="avatar">SD</span>
           <div>
             <b>Local workspace</b>
-            <small>Personal account</small>
+            <small>Stored on this device</small>
           </div>
         </div>
       </aside>
@@ -362,7 +356,7 @@ function App() {
                   ],
                 ].map(([Icon, text, desc]) => (
                   <section key={text} className="panel p-6">
-                    <Icon color="#1462ee" />
+                    <Icon />
                     <h3 className="mt-5">{text}</h3>
                     <p>{desc}</p>
                   </section>
