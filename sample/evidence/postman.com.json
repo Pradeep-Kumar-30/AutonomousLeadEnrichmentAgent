@@ -2,6 +2,7 @@
   "context": [
     {
       "url": "https://www.postman.com/",
+      
       "profiles": [],
       "emails": [],
       "text": "claude plugin marketplace add anthropics/claude-plugins-official\nSTEP 2\nclaude plugin install postman@claude-plugins-official\napi-discovery\nFind and reuse the APIs already in your org\nAPI\nengineering_\nengineering\nfor your agents\nMove from development to production faster, with higher accuracy\nand fewer tokens. Context, simulation, and verification for every agent.\nOnboard Your Agent\nWorks with Claude Code, Cursor, Codex and other coding agents\nDownload for Windows\nNot your OS? Download for Windows ARM64, Mac (Intel Chip, Apple Silicon Chip), or Linux (x64, ARM64)\nEquip your agents with pre-built skills\nDrop the Postman CLI into your coding agent: postman init loads Postman's agent skills so it can run collections, tests, and API workflows without leaving your editor. Run postman skills status to keep skills current.\nMARKETPLACE\nRead the docs\nGET THE POSTMAN PLUGIN\nClaude Code\nSTEP 1\napi-testing\nGenerate request collections and assertions that catch regressions\napi-mocking\nSpin up a mock server before the API exists\napi-monitoring\nWatch live endpoints for uptime and drift\nci-integrati"
